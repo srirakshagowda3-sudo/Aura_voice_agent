@@ -1,0 +1,46 @@
+{
+  "slug": "aura-salon",
+  "name": "Aura Salon",
+  "timezone": "Asia/Kolkata",
+  "address": "48 Park Avenue, Koramangala, Bengaluru",
+  "slot_minutes": 30,
+  "cancel_window_hours": 2,
+  "greeting": "Thank you for calling Aura Salon. How can I help you today?",
+  "staff": [
+    {
+      "name": "Meera Iyer",
+      "description": "Haircuts and styling",
+      "hours": {"days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat"], "start": "10:00", "end": "14:00"}
+    },
+    {
+      "name": "Vikram Desai",
+      "description": "Hair colour and hair spa",
+      "hours": {"days": ["Tue", "Thu", "Sat"], "start": "16:00", "end": "20:00"}
+    },
+    {
+      "name": "Priya Menon",
+      "description": "Facials and clean-ups",
+      "hours": {"days": ["Mon", "Wed", "Fri"], "start": "09:00", "end": "13:00"}
+    }
+  ],
+  "services": [
+    {"name": "Haircut (women)", "staff": "Meera Iyer", "price": "Rs 650"},
+    {"name": "Haircut (men)", "staff": "Meera Iyer", "price": "Rs 450"},
+    {"name": "Blow dry and styling", "staff": "Meera Iyer", "price": "Rs 550"},
+    {"name": "Hair colour", "staff": "Vikram Desai", "price": "From Rs 2,800", "price_note": "The exact price depends on hair length."},
+    {"name": "Hair spa", "staff": "Vikram Desai", "price": "Rs 1,400"},
+    {"name": "Facial", "staff": "Priya Menon", "price": "Rs 1,600"},
+    {"name": "Clean-up", "staff": "Priya Menon", "price": "Rs 900"}
+  ],
+  "faqs": [
+    {"topic": "Payment", "answer": "We accept cash, UPI and cards."},
+    {"topic": "Walk-ins", "answer": "Walk-ins are welcome, but customers with a booking are served first."},
+    {"topic": "Parking", "answer": "Street parking only."},
+    {"topic": "Late arrival", "answer": "If you are more than 15 minutes late, your booking may be moved to the next free slot."},
+    {"topic": "Discounts", "answer": "There are no discounts right now."}
+  ],
+  "not_offered": ["nail art", "waxing", "makeup", "tattoos", "home service"],
+  "no_info": [
+    {"topic": "membership or packages", "answer": "We have no membership or package information on file."}
+  ]
+}
